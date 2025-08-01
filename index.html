@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Job Management</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="status-bar">
+                <span class="time">9:41</span>
+                <div class="status-icons">
+                    <i class="fas fa-signal"></i>
+                    <i class="fas fa-wifi"></i>
+                    <i class="fas fa-battery-full"></i>
+                </div>
+            </div>
+            <h1 class="welcome-title">Welcome</h1>
+        </header>
+
+        <!-- Main Dashboard -->
+        <main class="dashboard">
+            <!-- Home Icon -->
+            <div class="home-icon-container">
+                <div class="home-icon">
+                    <i class="fas fa-home"></i>
+                </div>
+            </div>
+
+            <!-- Navigation Cards -->
+            <div class="nav-cards">
+                <div class="nav-card" data-page="jobs">
+                    <div class="nav-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <span class="nav-label">Jobs</span>
+                </div>
+                <div class="nav-card" data-page="clients">
+                    <div class="nav-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <span class="nav-label">Clients</span>
+                </div>
+                <div class="nav-card" data-page="messages">
+                    <div class="nav-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <span class="nav-label">Messages</span>
+                </div>
+                <div class="nav-card" data-page="reports">
+                    <div class="nav-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <span class="nav-label">Reports</span>
+                </div>
+            </div>
+
+            <!-- Today Section -->
+            <div class="today-section">
+                <div class="today-content">
+                    <h2>Today</h2>
+                    <p class="job-count">2 Jobs</p>
+                </div>
+                <button class="view-jobs-btn">View jobs</button>
+            </div>
+
+            <!-- Performance Section -->
+            <div class="performance-section">
+                <h2>Performance</h2>
+                <div class="performance-cards">
+                    <div class="performance-card">
+                        <div class="performance-number">5</div>
+                        <div class="performance-label">Ongoing</div>
+                    </div>
+                    <div class="performance-card">
+                        <div class="performance-number">12</div>
+                        <div class="performance-label">Completed</div>
+                    </div>
+                    <div class="performance-card">
+                        <div class="performance-number">1</div>
+                        <div class="performance-label">Canceled</div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Bottom Navigation -->
+        <nav class="bottom-nav">
+            <div class="nav-item active" data-page="home">
+                <i class="fas fa-home"></i>
+                <span>Home</span>
+            </div>
+            <div class="nav-item" data-page="jobs">
+                <i class="fas fa-briefcase"></i>
+                <span>Jobs</span>
+            </div>
+            <div class="nav-item" data-page="clients">
+                <i class="fas fa-users"></i>
+                <span>Clients</span>
+            </div>
+            <div class="nav-item" data-page="more">
+                <i class="fas fa-ellipsis-h"></i>
+                <span>More</span>
+            </div>
+        </nav>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
