@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile App Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="mobile-container">
+        <!-- Status Bar -->
+        <div class="status-bar">
+            <div class="status-left">9:41</div>
+            <div class="status-center">
+                <div class="dynamic-island"></div>
+            </div>
+            <div class="status-right">
+                <i class="fas fa-signal"></i>
+                <i class="fas fa-wifi"></i>
+                <i class="fas fa-battery-full"></i>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Header -->
+            <div class="header">
+                <h1>Welcome</h1>
+            </div>
+
+            <!-- Main Home Icon -->
+            <div class="home-icon">
+                <div class="icon-container">
+                    <i class="fas fa-home"></i>
+                </div>
+            </div>
+
+            <!-- Navigation Grid -->
+            <div class="nav-grid">
+                <div class="nav-item" data-section="jobs">
+                    <div class="nav-icon">
+                        <i class="fas fa-clipboard-check"></i>
+                    </div>
+                    <span class="nav-text">Jobs</span>
+                </div>
+                <div class="nav-item" data-section="clients">
+                    <div class="nav-icon">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <span class="nav-text">Clients</span>
+                </div>
+                <div class="nav-item" data-section="messages">
+                    <div class="nav-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <span class="nav-text">Messages</span>
+                </div>
+                <div class="nav-item" data-section="reports">
+                    <div class="nav-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <span class="nav-text">Reports</span>
+                </div>
+            </div>
+
+            <!-- Today Section -->
+            <div class="today-section">
+                <div class="today-header">
+                    <h3>Today</h3>
+                    <span class="job-count">2 Jobs</span>
+                </div>
+                <button class="view-jobs-btn">View jobs</button>
+            </div>
+
+            <!-- Performance Section -->
+            <div class="performance-section">
+                <h3>Performance</h3>
+                <div class="performance-grid">
+                    <div class="performance-card">
+                        <div class="performance-number">5</div>
+                        <div class="performance-label">Ongoing</div>
+                    </div>
+                    <div class="performance-card">
+                        <div class="performance-number">12</div>
+                        <div class="performance-label">Completed</div>
+                    </div>
+                    <div class="performance-card">
+                        <div class="performance-number">1</div>
+                        <div class="performance-label">Canceled</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Navigation -->
+        <div class="bottom-nav">
+            <div class="nav-tab active" data-tab="home">
+                <i class="fas fa-home"></i>
+                <span>Home</span>
+            </div>
+            <div class="nav-tab" data-tab="jobs">
+                <i class="fas fa-clipboard"></i>
+                <span>Jobs</span>
+            </div>
+            <div class="nav-tab" data-tab="clients">
+                <i class="fas fa-user"></i>
+                <span>Clients</span>
+            </div>
+            <div class="nav-tab" data-tab="more">
+                <i class="fas fa-ellipsis-h"></i>
+                <span>More</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
